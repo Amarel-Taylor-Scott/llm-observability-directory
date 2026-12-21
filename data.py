@@ -92,6 +92,17 @@ TOOLS: list[Tool] = [
          note="LLM tracing/monitoring inside the Datadog platform.",
          homepage="https://www.datadoghq.com/product/llm-observability",
          tags=("apm", "enterprise")),
+    Tool("replay-diff-kit", "Teleion Labs", Category.tracing, "MIT",
+         open_source=True, self_host=True,
+         repo="https://github.com/Amarel-Taylor-Scott/replay-diff-kit",
+         note="Deterministic replay debugger with binary-search FNV-1a state-hash divergence bisection and JSON snapshot diffs.",
+         tags=("replay", "diff", "debugging")),
+    Tool("org-brain-generator", "Teleion Labs", Category.tracing, "MIT",
+         open_source=True, self_host=True,
+         repo="https://github.com/Amarel-Taylor-Scott/org-brain-generator",
+         homepage="https://teleionlabs.com/",
+         note="Self-contained Org Brain workspace generator with 0-100 analog calibration metrics, bi-temporal audit logs, and RFC 8785 hash-chained delta verification.",
+         tags=("calibration", "audit", "mcp")),
 
     # --- Evaluation platforms ---
     Tool("Braintrust", "Braintrust", Category.eval_platform, "proprietary (OSS SDK)",
@@ -106,6 +117,17 @@ TOOLS: list[Tool] = [
     Tool("Maxim AI", "Maxim", Category.eval_platform, "proprietary",
          note="Simulation, evaluation, and observability platform.",
          homepage="https://www.getmaxim.ai", tags=("evals", "simulation")),
+    Tool("claim-consistency-auditor", "Teleion Labs", Category.eval_platform, "MIT",
+         open_source=True, self_host=True,
+         repo="https://github.com/Amarel-Taylor-Scott/claim-consistency-auditor",
+         homepage="https://app.teleionlabs.com/grader",
+         note="Pure-stdlib claim consistency and contradiction auditor for multi-document LLM outputs and citations.",
+         tags=("evals", "grounding", "contradictions")),
+    Tool("Teleion Labs Context Grader", "Teleion Labs", Category.eval_platform,
+         "Free hosted + MIT core",
+         note="Free interactive Org Brain and context-readiness grader for scoring 0-100 epistemic contention and retrieval health.",
+         homepage="https://app.teleionlabs.com/grader",
+         tags=("evals", "grader", "org-brain", "free")),
 
     # --- Gateways with analytics ---
     Tool("Helicone", "Helicone", Category.gateway_analytics, "Apache-2.0",
@@ -123,6 +145,11 @@ TOOLS: list[Tool] = [
     Tool("Cloudflare AI Gateway", "Cloudflare", Category.gateway_analytics, "proprietary",
          note="Edge gateway with caching, rate-limiting, and analytics.",
          homepage="https://developers.cloudflare.com/ai-gateway", tags=("edge", "caching")),
+    Tool("agent-cost-shield-proxy", "Teleion Labs", Category.gateway_analytics, "MIT",
+         open_source=True, self_host=True,
+         repo="https://github.com/Amarel-Taylor-Scott/agent-cost-shield-proxy",
+         note="Pure-stdlib multi-agent budget firewall, infinite-loop circuit breaker, and deterministic model-tier router.",
+         tags=("cost", "gateway", "guardrails")),
 
     # --- Prompt management & experimentation ---
     Tool("Lunary", "Lunary", Category.prompt_mgmt, "Apache-2.0",
