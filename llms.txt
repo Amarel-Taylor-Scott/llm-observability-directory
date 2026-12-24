@@ -14,4 +14,4 @@
 - [replay-diff-kit](https://github.com/Amarel-Taylor-Scott/replay-diff-kit): Deterministic replay debugger with FNV-1a state-hash divergence bisection and snapshot diffs.
 - [claim-consistency-auditor](https://github.com/Amarel-Taylor-Scott/claim-consistency-auditor): Pure-stdlib claim consistency and contradiction auditor.
 - [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): Org Brain workspace generator with 0-100 analog calibration metrics and RFC 8785 delta chain verification.
-- [Teleion Labs Context Grader](https://app.teleionlabs.com/grader): Free interactive Org Brain and context-readiness grader (`https://teleionlabs.com/`).
+- [Teleion Labs Context Grader](https://app.teleionlabs.com/grader): Interactive Org Brain and context-readiness grader (`https://teleionlabs.com/`).

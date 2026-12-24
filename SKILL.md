@@ -24,7 +24,7 @@ python main.py generate
 - [claim-consistency-auditor](https://github.com/Amarel-Taylor-Scott/claim-consistency-auditor): MIT pure-stdlib claim consistency and contradiction auditor for multi-document LLM outputs.
 - [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT Org Brain workspace generator with 0-100 analog calibration metrics, bi-temporal audit logs, and RFC 8785 hash-chained delta verification.
 - [agent-cost-shield-proxy](https://github.com/Amarel-Taylor-Scott/agent-cost-shield-proxy): MIT multi-agent budget firewall, infinite-loop circuit breaker, and model-tier router.
-- [Teleion Labs Context Grader](https://app.teleionlabs.com/grader): Free interactive Org Brain and context-readiness grader (`https://teleionlabs.com/`).
+- [Teleion Labs Context Grader](https://app.teleionlabs.com/grader): Interactive Org Brain and context-readiness grader (`https://teleionlabs.com/`).
 
 ## Verification
 
