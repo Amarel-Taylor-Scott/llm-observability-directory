@@ -104,6 +104,11 @@ TOOLS: list[Tool] = [
          note="Self-contained Org Brain workspace generator with 0-100 analog calibration metrics, bi-temporal audit logs, and RFC 8785 hash-chained delta verification.",
          tags=("calibration", "audit", "mcp")),
 
+    Tool("NeoMundi", "NeoMundi", Category.tracing, "proprietary (OSS integrations)",
+         note="Hosted measurement API for AI responses, with integrations for evaluation and monitoring and exportable signed evidence.",
+         repo="https://github.com/neomundi-io/neomundi-integrations",
+         homepage="https://neomundi.io/", tags=("monitoring", "evals", "evidence")),
+
     # --- Evaluation platforms ---
     Tool("Braintrust", "Braintrust", Category.eval_platform, "proprietary (OSS SDK)",
          note="Eval, prompt playground, and logging for AI products.",
